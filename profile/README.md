@@ -4,7 +4,7 @@ Open-source **Go AI / ML** — neural engines, GPU backends, and tooling.
 
 ## Flagship
 
-**[Welvet](https://github.com/openfluke/welvet)** — Go AI engine: layers, quants / k-quants, and backends (CPU SIMD · WebGPU · CUDA · Metal · MLX · Vulkan · ROCm · QNN).
+**[Welvet](https://github.com/openfluke/welvet)** — Go AI engine: layers, quants / k-quants, and backends (CPU SIMD · WebGPU · CUDA · Metal · MLX · Vulkan · ROCm · OpenCL · QNN).
 
 **📚 [Welvet feature book](https://openfluke.github.io/welvet/)** — why/what for every package, with runnable Go examples ([openfluke.github.io](https://openfluke.github.io/)).
 
@@ -17,6 +17,7 @@ Open-source **Go AI / ML** — neural engines, GPU backends, and tooling.
 | [welvet.mlx](https://github.com/openfluke/welvet.mlx) | Apple MLX |
 | [welvet.vulkan](https://github.com/openfluke/welvet.vulkan) | Vulkan |
 | [welvet.rocm](https://github.com/openfluke/welvet.rocm) | AMD ROCm / HIP |
+| [welvet.opencl](https://github.com/openfluke/welvet.opencl) | OpenCL |
 | [welvet.qnn](https://github.com/openfluke/welvet.qnn) | Qualcomm Hexagon / QNN |
 | [w2a](https://github.com/openfluke/w2a) | Automated parity & tests |
 | [octo](https://github.com/openfluke/octo) | Model shell (HF → ENTITY → run) |
